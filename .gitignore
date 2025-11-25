@@ -1,0 +1,11 @@
+# Entornos virtuales (el nombre de tu carpeta suele ser venv o env)
+venv/
+env/
+.venv/
+
+# Archivos compilados de Python (basura que no necesitas subir)
+__pycache__/
+*.py[cod]
+
+# Variables de entorno (¡MUY IMPORTANTE! Aquí van tus claves secretas)
+.env
